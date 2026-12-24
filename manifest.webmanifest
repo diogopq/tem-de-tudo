@@ -1,0 +1,34 @@
+{
+ "id": "./",
+ "name": "Tem de Tudo",
+ "short_name": "Tem de Tudo",
+ "description": "Um prédio, um negócio por andar",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#eebf90",
+ "theme_color": "#ffd97a",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-recorte-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
