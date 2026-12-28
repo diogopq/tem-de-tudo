@@ -1,5 +1,5 @@
-const PREFIXO = 'tem-de-tudo-', CACHE = PREFIXO + '0.13.0'
-const ARQUIVOS = ["./","./assets/baloo-2-latin-500-normal-CmLZ27r7.woff2","./assets/baloo-2-latin-600-normal-tIfxVoAe.woff2","./assets/baloo-2-latin-700-normal-CqTg7A15.woff2","./assets/baloo-2-latin-800-normal-BbF3Etk1.woff2","./assets/index-BZuaN_dT.js","./assets/index-Dh_nbd_z.css","./icone-180.png","./icone-192.png","./icone-512.png","./icone-recorte-512.png","./icone.png","./index.html","./manifest.webmanifest"]
+const PREFIXO = 'tem-de-tudo-', CACHE = PREFIXO + '0.14.0'
+const ARQUIVOS = ["./","./assets/baloo-2-latin-500-normal-CmLZ27r7.woff2","./assets/baloo-2-latin-600-normal-tIfxVoAe.woff2","./assets/baloo-2-latin-700-normal-CqTg7A15.woff2","./assets/baloo-2-latin-800-normal-BbF3Etk1.woff2","./assets/index-CZKtvxoS.css","./assets/index-wgLRKlNy.js","./icone-180.png","./icone-192.png","./icone-512.png","./icone-recorte-512.png","./icone.png","./index.html","./manifest.webmanifest"]
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS.map(a => new Request(a, { cache: 'no-cache' }))))))
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith(PREFIXO) && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())))
 const guardado = r => caches.match(r, { ignoreSearch: true })
